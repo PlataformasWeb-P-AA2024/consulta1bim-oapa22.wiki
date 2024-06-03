@@ -1,4 +1,9 @@
-# MongoDB
+# MongoDB 
+<div>
+<p style = 'text-align:center;'>
+<img src="https://www.google.com/url?sa=i&url=https%3A%2F%2Fes.m.wikipedia.org%2Fwiki%2FArchivo%3AMongoDB_Logo.svg&psig=AOvVaw3w9FahBdgsfh_hFwW2J0bo&ust=1717461002643000&source=images&cd=vfe&opi=89978449&ved=0CBAQjRxqFwoTCMj1-vuWvoYDFQAAAAAdAAAAABAJ" width="800px">
+</p>
+</div>
 MongoDB es un programa de gestión de bases de datos NoSQL de código abierto, este tipo de bases de datos son útiles cuando se trabaja con un amplio conjunto de datos distribuidos. MongoDB es una herramienta que gestiona información orientada a documentos, almacenar o recuperar información.
 
 Como se mencionó anteriormente, es usada para grandes volumenes de datos, lo que ayuda a las organizaciones a gestionar dichos datos mientras se mantiene el rendimiento rápido. También es usaod para hacer consultas ad-hoc, indexación, equilibrio de carga, agregación, ejecución de JavaScript del lado del servidor y otras funciones.
