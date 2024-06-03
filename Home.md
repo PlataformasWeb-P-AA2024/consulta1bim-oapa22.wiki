@@ -4,8 +4,8 @@
 <img src="https://upload.wikimedia.org/wikipedia/commons/9/93/MongoDB_Logo.svg" width="800px">
 </p>
 </div>
-MongoDB es un programa de gestión de bases de datos NoSQL de código abierto, este tipo de bases de datos son útiles cuando se trabaja con un amplio conjunto de datos distribuidos. MongoDB es una herramienta que gestiona información orientada a documentos, almacena y recupera información.
 
+MongoDB es un programa de gestión de bases de datos NoSQL de código abierto, este tipo de bases de datos son útiles cuando se trabaja con un amplio conjunto de datos distribuidos. MongoDB es una herramienta que gestiona información orientada a documentos, almacena y recupera información.
 
 Como se mencionó anteriormente, es usada para grandes volumenes de datos, lo que ayuda a las organizaciones a gestionar dichos datos mientras se mantiene el rendimiento rápido. También es usado para hacer consultas ad-hoc, indexación, equilibrio de carga, agregación, ejecución de JavaScript del lado del servidor y otras funciones.
 
