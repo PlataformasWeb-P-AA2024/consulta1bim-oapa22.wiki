@@ -11,6 +11,16 @@ Como se mencionó anteriormente, es usada para grandes volumenes de datos, lo qu
 
 Los documentos que se usa en las bases de datos NoSQL están compuestos por pares de clave-valor, una colección equivale a una tabla en SQl, la colección contiene un conjunto de documentos. Además, MongoDB ofrece soporte para muchos lenguajes de programación, como C, C++, C#, Java, Python, entre otros.
 
+Algunas ventajas de MongoDB son:
+* Sin esquemas: al igual que en otras bases de datos NoSQL, MongoDB no requiere de esquemas predefinidos, almacena cualquier tipo de dato, lo que proporciona la capacidad de crear cualquier cantidad de campos en un documento.
+* Escalabilidad: su escalabilidad horizontal la convierte en una base de datos útil para empresas que ejecutan aplicaciones orientadas al Big Data.
+* Soporte de terceros: MongoDB admite varios motores de almacenamiento conectables que permite a terceros desarrollar sus propios motores de almacenamiento para MongoDB.
+
+Algunas desventajas de MongoDB son:
+* Consistencia de los datos: MongoDB no proporciona integridad referencial completa mediante el uso de restricciones de clave externa, lo que podría afectar la coherencia de los datos.
+* Continuidad: Con su estrategia de conmutación por error automática, un usuario configura solo un nodo maestro en un clúster de MongoDB. Si el maestro falla, otro nodo se convertirá automáticamente al nuevo maestro.
+* Límites de escritura: El nodo maestro único de MongoDB también limita la rapidez con la que se pueden escribir datos en la base de datos.
+
 # Instalación
 Para la instalación de MongoDB en Ubuntu se siguió la documentación oficial.
 
@@ -95,6 +105,7 @@ Adicionalmente, se puede verificar el estado de MongoDB con el siguiente comando
 
 # Bibliografía
 Documentación de MongoDB sobre la instalación en Ubuntu: [https://www.mongodb.com/docs/manual/tutorial/install-mongodb-on-ubuntu/](https://www.mongodb.com/docs/manual/tutorial/install-mongodb-on-ubuntu/)
+
 Información sobre MongoDB: [https://www.techtarget.com/searchdatamanagement/definition/MongoDB](https://www.techtarget.com/searchdatamanagement/definition/MongoDB)
 
 
