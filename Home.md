@@ -64,7 +64,24 @@ echo "mongodb-org-tools hold" | sudo dpkg --set-selections`
 </p>
 </div>
 
-# Bibliografía
+7. Para iniciar MongoDB introducir el siguiente comando.
 
+`sudo systemctl start mongod`
+<div>
+<p style = 'text-align:center;'>
+<img src="https://github.com/PlataformasWeb-P-AA2024/consulta1bim-oapa22/blob/main/imagenes/7.png" width="800px">
+</p>
+</div>
+
+Adicionalmente, se puede verificar el estado de MongoDB con el siguiente comando.
+`sudo systemctl status mongod`
+<div>
+<p style = 'text-align:center;'>
+<img src="https://github.com/PlataformasWeb-P-AA2024/consulta1bim-oapa22/blob/main/imagenes/8.png" width="800px">
+</p>
+</div>
+
+# Bibliografía
+Documentación de MongoDB sobre la instalación en Ubuntu: [https://www.mongodb.com/docs/manual/tutorial/install-mongodb-on-ubuntu/](https://www.mongodb.com/docs/manual/tutorial/install-mongodb-on-ubuntu/)
 
 
