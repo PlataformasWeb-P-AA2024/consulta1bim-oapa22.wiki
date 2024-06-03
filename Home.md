@@ -95,5 +95,6 @@ Adicionalmente, se puede verificar el estado de MongoDB con el siguiente comando
 
 # Bibliografía
 Documentación de MongoDB sobre la instalación en Ubuntu: [https://www.mongodb.com/docs/manual/tutorial/install-mongodb-on-ubuntu/](https://www.mongodb.com/docs/manual/tutorial/install-mongodb-on-ubuntu/)
+Información sobre MongoDB: [https://www.techtarget.com/searchdatamanagement/definition/MongoDB](https://www.techtarget.com/searchdatamanagement/definition/MongoDB)
 
 
